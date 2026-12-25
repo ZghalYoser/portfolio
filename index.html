@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Yossra Zghal</title>
+<meta name="claude:search" content="Personal portfolio of Yossra Zghal, full stack developer. A 3D plane flies over a map from Sfax to Monaco and stops in five cities to tell her studies and jobs; it grows from paper plane to airliner. Then projects to try, in French and English. Also: developer portfolio, online resume, CV website.">
+<meta name="description" content="Yossra Zghal, développeuse full stack Java Spring Boot et Angular. Projets, parcours, compétences et formation.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* Idée : une seule ligne relie tout, comme sur le CV. */
+@font-face{font-family:Manrope;font-weight:500;src:url(fonts/manrope-latin-500-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:700;src:url(fonts/manrope-latin-700-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:800;src:url(fonts/manrope-latin-800-normal.woff2)}
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+:root{color-scheme:light;--k:#141414;--t:#3a3a3a;--m:#636363;--r:#e5432d;--rt:#cf3420;--p:#e6f3fb;--l:#e3dedc;--rail:clamp(38px,7vw,96px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:#fff;color:var(--t);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;color:var(--k);margin:0;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,52px);font-weight:800;line-height:1.05}h3{font-size:clamp(22px,2.6vw,28px);font-weight:800;line-height:1.15}
+p{margin:0;max-width:66ch}a{color:inherit}ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--r);outline-offset:3px;border-radius:4px}
+.w{width:min(1180px,100%);margin:auto;padding-inline:max(16px,3vw)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:2px solid var(--k);background:var(--k);color:#fff;font-weight:600;text-decoration:none;transition:.2s}.btn:hover{background:var(--rt);border-color:var(--rt)}.btn.o{background:#fff;color:var(--k)}.btn.o:hover{color:var(--rt);background:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid var(--l)}
+.top .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0 20px;min-height:76px}
+.top .me{font:800 20px Manrope,sans-serif;color:var(--k);text-decoration:none;white-space:nowrap;justify-self:start;padding:10px 0}
+.top nav{position:relative;display:grid;grid-template-columns:repeat(5,112px)}
+.top nav::before,#fill{content:"";position:absolute;left:10%;width:80%;top:17px;height:4px;border-radius:4px;background:var(--l)}#fill{background:var(--r);transform-origin:left;transform:scaleX(0)}
+.top nav a{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 0 8px;min-height:44px;font-size:15px;line-height:1.2;font-weight:600;text-decoration:none;color:var(--t)}
+.top nav i{width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid #cbc3c0;transition:background .25s,border-color .25s,transform .25s cubic-bezier(.3,2,.5,1)}
+.top nav a:hover i,.top nav .done i{border-color:var(--r)}.top nav .done i{background:var(--r)}.top nav a:hover,.top nav [aria-current]{color:var(--rt)}.top nav [aria-current] i{transform:scale(1.35)}
+.top .act{display:flex;gap:8px;justify-self:end}.top .btn{min-height:44px;padding:0 18px;font-size:15px;gap:8px;white-space:nowrap}.btn svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#lang{height:44px;min-width:52px;border:2px solid var(--k);border-radius:99px;background:#fff;color:var(--k);font:600 15px Inter,sans-serif;cursor:pointer}#lang:hover{border-color:var(--r);color:var(--rt)}
+@media(max-width:960px){html{scroll-padding-top:120px}.top .w{grid-template-columns:1fr auto;padding-block:6px 2px}.top nav{grid-row:2;grid-column:1/-1;grid-template-columns:repeat(5,minmax(0,1fr))}.top nav a{font-size:clamp(11.5px,3.2vw,15px)}}
+</style>
+<header class="top"><div class="w"><a class="me" href="#main">Yossra ZGHAL</a>
+<nav aria-label="Sections"><b id="fill"></b><a href="#parcours"><i></i><span data-en="Experience">Parcours</span></a><a href="#projets"><i></i><span data-en="Projects">Projets</span></a><a href="#competences"><i></i><span data-en="Skills">Technos</span></a><a href="#formation"><i></i><span data-en="Education">Formation</span></a><a href="#contact"><i></i><span data-en="Contact">Contact</span></a></nav>
+<div class="act"><button id="lang" type="button" aria-label="Read this page in English">EN</button></div></div></header>
+
+<main id="main">
+<style>
+main{position:relative}#line{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;overflow:visible}
+#line path{fill:none;stroke-width:4;stroke-linecap:round}#base{stroke:var(--l)}#red{stroke:var(--r)}#ball{fill:var(--r)}
+section{position:relative}
+/* le voyage : la carte reste à l'écran pendant qu'on descend */
+.vol{height:calc(6.4*(100svh - 77px));background:#cdeafa}.sc{position:sticky;top:77px;height:calc(100svh - 77px);min-height:560px;overflow:hidden;overflow:clip}
+#carte{position:absolute;inset:0;width:100%;height:100%;display:block}
+.vi{position:absolute;left:0;top:0;font:800 17px Manrope,sans-serif;color:var(--k);background:#fff;border-radius:99px;padding:3px 13px;pointer-events:none;transition:opacity .3s;white-space:nowrap;opacity:0}
+.in0,.et{position:absolute;transition:opacity .45s,transform .55s cubic-bezier(.2,1.1,.3,1),visibility .45s;opacity:0;visibility:hidden;transform:translateY(46px)}.now{opacity:1;visibility:visible;transform:none}
+.in0{inset:0;pointer-events:none}.in0 a{pointer-events:auto}.in0{background:linear-gradient(#9fd6f5,#e9f7fe 78%)}.in0 .tx{position:absolute;left:max(24px,5vw);top:46%;transform:translateY(-50%);width:min(46%,500px);color:#1f2a33}
+#start{position:absolute;left:50%;bottom:0;width:0;height:0}.in0 .btn{pointer-events:auto;font-family:inherit;font-size:17px;cursor:pointer}.in0 h1{font-size:clamp(42px,5.6vw,74px);font-weight:500;line-height:.96;letter-spacing:-.045em}.in0 h1 b{font-weight:800;display:block}.job{font:800 clamp(21px,2.2vw,28px)/1.2 Manrope,sans-serif;color:#c22f1b;margin:12px 0 10px}.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+/* le ciel du départ */
+.in0 .me1{position:absolute;right:max(0px,2vw);bottom:0;height:min(84%,640px,53vw);width:auto}.in0 .nu{position:absolute;height:auto;animation:drift 9s ease-in-out infinite alternate}@keyframes drift{to{translate:var(--v,30px) 0}}
+.n1{left:-3%;top:1%;width:170px;--v:46px}.n2{left:43%;top:5%;width:170px;--v:-36px}.n3{right:-5%;top:20%;width:230px;--v:-40px}.n4{left:-9%;bottom:-13%;width:46%;--v:26px}.n5{left:27%;bottom:-13%;width:46%;--v:-30px}.n6{right:20%;bottom:-19%;width:40%;--v:28px}.n7{right:-13%;bottom:-13%;width:44%;--v:-26px}
+.rt0{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.av{position:absolute;left:0;top:0;width:clamp(76px,9vw,124px);height:auto;animation:fly 11s linear infinite}@keyframes fly{from{offset-distance:0%}to{offset-distance:100%}}
+.et{left:max(24px,4vw);top:0;bottom:0;margin:auto 0;height:fit-content;width:min(42%,440px);background:#fff;border-radius:30px;padding:28px 30px}
+.et .w1{font-weight:600;color:#c22f1b;font-size:16px}.et h2{font-size:clamp(27px,3vw,38px);line-height:1.06;margin:4px 0 14px}.et .his{color:var(--k);font-size:17px;line-height:1.5;margin-bottom:14px}.et h2{margin-bottom:10px!important}.et li{padding-left:24px;margin-top:9px;font-size:16px;line-height:1.45}.et li b{color:var(--k);font-weight:600}.et .bag{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px;font-size:15px;align-items:center}.et .bag b{width:100%;font-weight:600;color:var(--k)}.et .bag span{background:#d9eefa;color:var(--k);font-weight:600;border-radius:99px;padding:4px 12px}
+.go{box-shadow:0 6px 22px #0b355233;position:absolute;left:50%;bottom:20px;transform:translateX(-50%);display:flex;align-items:center;background:#fff;border-radius:99px;padding:5px;gap:2px}.go button{min-height:44px;min-width:44px;border:0;border-radius:99px;background:none;font:600 15px Inter,sans-serif;color:var(--k);padding:0 14px;cursor:pointer;white-space:nowrap}.go button:hover{color:var(--rt)}.go [aria-current]{background:var(--k);color:#fff!important}
+@media(max-width:960px){.sc{top:110px;height:calc(100svh - 110px)}.vol{height:calc(6.4*(100svh - 110px))}}
+@media(max-width:819px){.in0 .tx{left:20px;right:20px;width:auto;top:18px;transform:none}.in0 h1{font-size:46px}.in0 h1 b{display:inline}.in0 .job{margin:6px 0}.in0 .tx p{font-size:16px;line-height:1.45}.in0 .tx .pro{font-size:14.5px;line-height:1.42}.in0 .btn{padding:0 18px;font-size:16px;min-height:46px}.in0 .cta{margin-top:12px}.in0 .me1{max-height:none;right:50%;transform:translateX(50%);height:min(56%,calc(100% - 372px))}.n1{display:none}.n2{top:auto;bottom:44%;left:-12%;width:120px}.n3{top:auto;bottom:36%;width:130px}.n4,.n5,.n6,.n7{width:74%;bottom:-3%}.n5{left:16%;bottom:-6%}.n6{display:none}.n7{right:-22%}
+.et{left:12px;right:12px;width:auto;top:auto;bottom:78px;margin:0;padding:18px 20px;border-radius:24px}.et h2{font-size:23px;margin:2px 0 6px}.et .his{font-size:15px;line-height:1.38;margin-bottom:8px}.et h2{margin-bottom:4px!important}.et li{font-size:14px;line-height:1.34;margin-top:5px}.et .bag{margin-top:11px;gap:5px}.et .bag b{display:none}.et .bag span{font-size:13.5px;padding:3px 10px}.go{bottom:14px;max-width:calc(100% - 16px)}.go button{padding:0 9px;font-size:13px;min-width:40px}.go button:first-child{display:none}}
+</style>
+<section class="vol" id="parcours"><div class="sc" id="sc"><canvas id="carte" aria-hidden="true"></canvas><div id="vis" aria-hidden="true"></div>
+<div class="in0 now" data-e><img class="nu n1" src="nuage1.webp" alt=""><img class="nu n2" src="nuage2.webp" alt=""><img class="nu n3" src="nuage1.webp" alt=""><svg class="rt0" id="rt0" aria-hidden="true"></svg><img class="av" id="av" src="avion.webp" alt=""><img class="me1" src="portrait.webp" width="960" height="960" alt="Yossra Zghal"><img class="nu n4" src="nuage2.webp" alt=""><img class="nu n6" src="nuage1.webp" alt=""><img class="nu n5" src="nuage1.webp" alt=""><img class="nu n7" src="nuage2.webp" alt=""><div class="tx"><h1>Yossra <b>ZGHAL</b></h1><p class="job" data-en="Full Stack Developer">Développeuse Full Stack</p><p class="pro" data-en="Full Stack Developer passionate about technology, with experience in Monaco, France, Budapest and Tunisia. At Monaco Telecom, I designed and deployed on my own a Java Spring Boot / Angular application that cuts the time spent on operator claims by up to 80%. I work from the mockup to production, with skills in DevOps, Cloud and UX/UI.">Développeuse Full Stack passionnée par les technologies, avec des expériences à Monaco, en France, à Budapest et en Tunisie. Chez Monaco Telecom, j’ai conçu et déployé en autonomie une application Java Spring Boot / Angular qui réduit jusqu’à 80 % le temps de traitement des réclamations opérateurs. J’interviens de la maquette à la mise en production, avec des compétences en DevOps, Cloud et UX/UI.</p><div class="cta"><button class="btn" type="button" id="dec" data-en="Take off">Décoller</button><a class="btn o" href="CV_Yossra_Zghal_FullStack.pdf" download data-en="My CV">Mon CV</a></div></div></div>
+<div id="ets"></div><div class="go" id="go" role="group" aria-label="Étapes / Stops"></div></div><i id="start"></i></section>
+
+<style>
+.st{padding-block:120px 26px}.st .in{padding-left:var(--rail)}.st.r .in{padding-left:0;padding-right:var(--rail)}
+.dot{position:absolute;top:10px;left:calc(var(--rail)/2 - 13px);width:26px;height:26px;border-radius:50%;background:#fff;border:4px solid var(--l);z-index:2;transition:background .35s,border-color .35s,transform .35s cubic-bezier(.3,2,.5,1)}.st.r .dot{left:auto;right:calc(var(--rail)/2 - 13px)}
+.on>.dot{background:var(--r);border-color:var(--r);transform:scale(1.18)}
+.in{position:relative}.lead{font-size:19px;margin-top:14px}
+.pj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}.pj .tech{font-weight:600;color:var(--rt);font-size:15px;margin-top:8px}.pj p+p,.pj ul{margin-top:14px}.pj h3{font-size:clamp(27px,3.7vw,40px)}
+li{position:relative;padding-left:22px;margin-top:7px}li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;border:2.5px solid var(--r)}
+.fig{background:var(--p);border-radius:26px;padding:clamp(20px,3vw,36px);margin:0}.fig figcaption{font-size:14px;color:var(--t);margin-top:16px}
+@media(max-width:820px){.pj{grid-template-columns:minmax(0,1fr)}.st.r .in{padding-right:0;padding-left:var(--rail)}.st.r .dot{right:auto;left:calc(var(--rail)/2 - 13px)}}
+</style>
+<section class="st" id="projets"><div class="w"><div class="in" data-n><i class="dot"></i><h2 data-en="Three projects at Monaco Telecom">Trois projets chez Monaco Telecom</h2>
+<p class="lead" data-en="I work in the team that watches over the network and TV services. I suggested the first two tools, and I contribute to the third. You can try them here.">Je travaille dans l’équipe qui surveille le réseau et la télévision. J’ai proposé les deux premiers outils, et je participe au troisième. Vous pouvez les essayer ici.</p></div></div></section>
+
+<style>
+.race{display:grid;gap:18px}.race div{font-weight:600;color:var(--k)}.race b{display:block;font:800 clamp(34px,5vw,58px)/1 Manrope,sans-serif;letter-spacing:-.04em;margin:4px 0 10px;font-variant-numeric:tabular-nums}
+.race i{display:block;height:26px;border-radius:99px;background:var(--k);width:100%}.race .a i{background:var(--r);width:22.2%}
+.fig .btn{margin-top:20px;font-size:16px;font-family:inherit;cursor:pointer}.say{min-height:3.2em;margin-top:16px;font-weight:600;color:var(--k)}
+</style>
+<section class="st"><div class="w"><div class="in" data-n><i class="dot"></i><div class="pj"><div>
+<h3 id="cdr">CDR Management</h3><p class="tech">Angular 19 · Java Spring Boot · PostgreSQL · Docker</p>
+<p data-en="When a phone call fails, the team files a claim with the partner operator. Everything used to be done by hand. I suggested, designed, built and deployed this application on my own.">Quand un appel téléphonique échoue, l’équipe envoie une réclamation à l’opérateur partenaire. Tout se faisait à la main. J’ai proposé, conçu, développé et déployé cette application en autonomie.</p>
+<ul><li data-en="Reads the call files and finds the operator concerned">Lit les fichiers d’appels et trouve l’opérateur concerné</li><li data-en="Removes confidential data and creates the Excel file">Retire les données confidentielles et crée le fichier Excel</li><li data-en="Prepares the email and sends it with the attachment">Prépare l’email et l’envoie avec la pièce jointe</li></ul></div>
+<figure class="fig"><div class="race"><div><span data-en="Before, by hand">Avant, à la main</span><b id="t1">20-25 min</b><i id="b1"></i></div><div class="a"><span data-en="With my application">Avec mon application</span><b id="t2">5 min</b><i id="b2"></i></div></div><p class="say" id="cs" role="status"></p><button class="btn" type="button" id="cgo" data-en="Handle a claim">Traiter une réclamation</button><figcaption data-en="Time to handle one claim, about 150 claims a week.">Temps pour traiter une réclamation, environ 150 par semaine.</figcaption></figure>
+</div></div></div></section>
+
+<style>
+.tv{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(6px,1vw,10px)}.tv button{padding:0;aspect-ratio:16/11;min-height:44px;width:100%;border-radius:9px;background:linear-gradient(170deg,var(--c1) 55%,var(--c2) 56%);border:3px solid var(--k);cursor:pointer}.tv button.x{background:#141414}.tv button.ok{box-shadow:0 0 0 5px var(--r)}
+@media(max-width:820px){.st.r .pj .fig{order:2}}
+</style>
+<section class="st r"><div class="w"><div class="in" data-n><i class="dot"></i><div class="pj"><figure class="fig"><div class="tv" id="tv"></div><p class="say" id="ts" role="status"></p><button class="btn" type="button" id="tgo" data-en="Start watching">Commencer à surveiller</button></figure><div>
+<h3 id="tvp" data-en="TV channel monitoring">Surveillance des chaînes TV</h3><p class="tech">JavaScript · Node.js · FFmpeg · Figma</p>
+<p data-en="Faults were often discovered when customers called. I came up with this platform, which spots the problem first. It was built with the technical teams.">Les pannes étaient souvent connues quand les clients appelaient. J’ai eu l’idée de cette plateforme, qui repère le problème avant eux. Elle a été réalisée avec les équipes techniques.</p>
+<ul><li data-en="My part: all the Figma mockups and user journeys">Ma part : toutes les maquettes et les parcours sur Figma</li><li data-en="My part: web interface, dashboards, email alerts and maintenance windows">Ma part : interface web, tableaux de bord, alertes email et maintenances</li><li data-en="As a team: about 70% less CPU used to decode the video">En équipe : environ 70 % de processeur en moins pour lire les vidéos</li></ul></div>
+</div></div></div></section>
+
+<style>
+.chat{display:grid;gap:12px}.chat p{padding:13px 18px;border-radius:20px;max-width:88%;font-size:16px;line-height:1.45}.chat .q{background:var(--k);color:#fff;justify-self:end;border-bottom-right-radius:5px}.chat .a{background:#fff;color:var(--k);border-bottom-left-radius:5px}
+.qs{display:grid;gap:8px;margin-top:18px}.qs button{min-height:48px;padding:8px 18px;text-align:left;border:2px solid var(--k);border-radius:24px;background:none;color:var(--k);font:600 15px/1.35 Inter,sans-serif;cursor:pointer}.qs button:hover,.qs [aria-pressed=true]{border-color:var(--r);color:var(--rt)}#chat{min-height:215px;align-content:start}.chat .d{display:flex;gap:6px;background:#fff;border-radius:20px;padding:15px 18px;justify-self:start}.chat .d i{width:9px;height:9px;border-radius:50%;background:var(--r);animation:bo 1.2s infinite}.chat .d i:nth-child(2){animation-delay:.15s}.chat .d i:nth-child(3){animation-delay:.3s}@keyframes bo{0%,60%,100%{transform:none}30%{transform:translateY(-7px)}}
+</style>
+<section class="st"><div class="w"><div class="in" data-n><i class="dot"></i><div class="pj"><div>
+<h3 id="iap" data-en="AI assistant for the network">Assistant IA pour le réseau</h3><p class="tech">Python · MCP · Docker · Kubernetes</p>
+<p data-en="A team project, currently being tested. The assistant answers the team’s questions in plain language, to help them understand an incident faster.">Projet d’équipe, en phase de test. L’assistant répond aux questions de l’équipe en langage naturel, pour comprendre plus vite un incident.</p>
+<ul><li data-en="MCP server in Python that gives the assistant access to network alarms">Serveur MCP en Python, qui donne à l’assistant l’accès aux alarmes du réseau</li><li data-en="Read-only access, time-limited queries and secure sign-in">Accès en lecture seule, requêtes limitées dans le temps et connexion sécurisée</li><li data-en="Deployment with Docker, Kubernetes and ArgoCD">Déploiement avec Docker, Kubernetes et ArgoCD</li></ul></div>
+<figure class="fig"><div class="chat" id="chat" aria-live="polite"></div><div class="qs" id="qs"></div><figcaption data-en="Made-up example, no real data.">Exemple inventé, sans données réelles.</figcaption></figure>
+</div></div></div></section>
+
+
+<style>
+.map{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(44px,20vw,300px);margin:30px 0 56px;max-width:900px}.map svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}.map path{fill:none;stroke:var(--l);stroke-width:2}.map path.h{stroke:var(--r);stroke-width:4;stroke-dasharray:1;animation:dr .6s ease-out}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.map>div{display:flex;flex-direction:column;justify-content:space-between;gap:4px}.map #ms{align-items:flex-end}.map button,.map span{display:flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;font:700 clamp(16px,2vw,22px)/1.15 Manrope,sans-serif;color:var(--k);cursor:pointer;text-align:left}.map span{cursor:default;transition:opacity .3s}.map button::after,.map span::before{content:"";flex:none;width:16px;height:16px;border-radius:50%;border:4px solid var(--k);background:#fff;transition:.25s}.map button:hover,.map .h{color:var(--rt)}.map button.h::after,.map span.h::before{background:var(--r);border-color:var(--r);transform:scale(1.3)}
+@media(max-width:420px){.map{gap:44px}.map button,.map span{font-size:15px;gap:7px}}
+.sk{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:30px 44px}.sk b{display:block;font:800 21px Manrope,sans-serif;color:var(--k);margin-bottom:6px}
+</style>
+<section class="st r" id="competences"><div class="w"><div class="in" data-n><i class="dot"></i><h2 data-en="What I work with">Mes compétences</h2><p class="lead" data-en="Touch a technology: the line shows where I used it.">Touchez une technologie : la ligne montre où je l’ai utilisée.</p><div class="map" id="map"><svg id="wires" aria-hidden="true"></svg><div id="ms"></div><div id="mc"></div></div><div class="sk" id="sk"></div></div></div></section>
+
+<style>
+/* un diplôme = un billet d'avion */
+.ed{margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:20px}
+.bil{--sw:124px;position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--sw);min-height:236px;border-radius:24px;overflow:hidden;-webkit-mask:radial-gradient(circle 14px at calc(100% - var(--sw)) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - var(--sw)) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;mask:radial-gradient(circle 14px at calc(100% - var(--sw)) 0,#0000 97%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - var(--sw)) 100%,#0000 97%,#000) bottom/100% 51% no-repeat;transition:transform .3s cubic-bezier(.2,1.6,.4,1)}.bil:hover{transform:rotate(-1.4deg) translateY(-5px)}
+.bil .g{background:#dcf0fb;padding:24px 26px}.bil .g p{margin-top:6px;line-height:1.4}.bil .c{background:var(--c);border-left:3px dashed #14141466;color:var(--k);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;font-weight:600;font-size:15px;line-height:1.3}.bil .c b{font:800 38px/1 Manrope,sans-serif;letter-spacing:-.02em}.bil .c img{width:46px;height:auto;transform:rotate(-24deg)}
+.tam{position:absolute;right:calc(var(--sw) + 14px);bottom:12px;width:116px;height:116px;border-radius:50%;border:3px solid #c22f1b;box-shadow:inset 0 0 0 4px #dcf0fb,inset 0 0 0 5.5px #c22f1b;color:#c22f1b;display:grid;place-items:center;text-align:center;font:800 12px/1.22 Manrope,sans-serif;padding:8px;transform:rotate(-13deg)}
+.on .tam{animation:tam .5s .35s cubic-bezier(.3,1.5,.5,1) backwards}@keyframes tam{from{opacity:0;transform:rotate(12deg) scale(2.6)}}
+.plus{display:flex;flex-wrap:wrap;gap:30px 64px;margin-top:38px}.plus h3{font-size:21px;margin-bottom:12px}.plus ul{display:flex;flex-wrap:wrap;gap:10px}.plus li{margin:0;padding:10px 18px;border-radius:20px;line-height:1.25;font-size:15px}.plus li::before{display:none}.plus b{display:block;font:800 20px/1.3 Manrope,sans-serif;color:var(--k)}.az li{background:#5cb6e6;color:var(--k)}.la li{background:#ffd35c;color:var(--k);border-bottom-left-radius:4px}
+@media(max-width:600px){.bil{--sw:86px;min-height:150px}.bil .g{padding:20px 18px}.bil .g:has(+.tam){padding-bottom:112px}.bil .c b{font-size:27px}.bil .c{font-size:13.5px}.tam{width:98px;height:98px;font-size:10.5px;padding:6px;right:calc(var(--sw) + 10px)}}
+</style>
+<section class="st" id="formation"><div class="w"><div class="in" data-n><i class="dot"></i><h2 data-en="Education">Ma formation</h2><div class="ed" id="ed"></div>
+<div class="plus"><div><h3 data-en="Microsoft Azure certifications">Certifications Microsoft Azure</h3><ul class="az"><li><b>AZ-900</b>Azure Fundamentals</li><li><b>AI-900</b>Azure AI</li><li><b>DP-900</b>Azure Data</li></ul></div>
+<div><h3 data-en="I speak three languages">Je parle trois langues</h3><ul class="la"><li><b lang="fr">Bonjour</b><span data-en="French">français</span></li><li><b lang="en">Hello</b><span data-en="English">anglais</span></li><li><b lang="ar">مرحبا</b><span data-en="Arabic">arabe</span></li></ul></div></div></div></div></section>
+
+<style>
+/* la carte postale */
+.end{overflow:hidden;overflow:clip;background:linear-gradient(#ffffff,#a9dbf6 34%,#d9f0fc);margin-top:40px;padding-block:150px 150px;text-align:center}.end .in{padding:0!important}.end .dot{left:50%!important;right:auto!important;margin-left:-13px;top:-62px}
+.end h2{font-size:clamp(36px,6vw,66px)}.end .sub{margin:12px auto 0;color:#1f2a33}
+.cp{position:relative;z-index:2;max-width:1000px;margin:36px auto 0;background:#fff;border-radius:16px;padding:14px;box-shadow:0 26px 60px #0b355236;text-align:left;transform:rotate(-1.2deg);transition:transform .5s cubic-bezier(.2,1.2,.4,1)}.cp:hover,.cp:focus-within{transform:none}
+.cp .bd{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border-radius:8px;padding:30px 0;background:#fff}.cp::before{content:"";position:absolute;inset:0;border-radius:16px;padding:11px;background:repeating-linear-gradient(-45deg,#e5432d 0 18px,#fff 18px 36px,#3b9fdb 36px 54px,#fff 54px 72px);-webkit-mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none}
+#msg{padding:0 34px;display:flex;flex-direction:column;justify-content:center;color:var(--k)}#msg p{font:500 clamp(18px,1.9vw,22px)/1.5 Manrope,sans-serif;margin:0 0 12px;max-width:none}#msg .hi{font-weight:800;font-size:clamp(25px,2.8vw,33px);line-height:1.2}#msg .sig{font-weight:800}#msg .cta{margin-top:12px}
+.adr{position:relative;border-left:2px solid #cfdbe3;padding:0 30px;display:flex;flex-direction:column}
+.tim{align-self:flex-end;width:122px;height:148px;background:#ffd35c;overflow:hidden;outline:7px dotted #fff;outline-offset:-3px;position:relative}.tim img{position:absolute;left:50%;bottom:0;height:88%;width:auto;max-width:none;transform:translateX(-50%)}
+.cac{position:absolute;right:112px;top:34px;width:104px;height:104px;border-radius:50%;border:2.5px solid #1f2a33;color:#1f2a33;display:grid;place-items:center;text-align:center;font:800 13px/1.25 Manrope,sans-serif;transform:rotate(-16deg);opacity:.72;pointer-events:none}
+.adr ul{margin-top:auto;padding-top:26px}.adr li{margin:0;padding:0;border-bottom:2px solid #cfdbe3;font-weight:600;color:var(--k);font-size:16px}.adr li::before{display:none}.adr li a,.adr li span{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere;text-decoration:none}.adr li a:hover{color:var(--rt)}
+.end .nu{position:absolute;height:auto;animation:drift 9s ease-in-out infinite alternate}.e1{left:-6%;bottom:-40px;width:42%;--v:28px}.e2{left:28%;bottom:-80px;width:44%;--v:-30px}.e3{right:-8%;bottom:-40px;width:44%;--v:26px}.e4{left:3%;top:210px;width:170px}.e5{right:1%;top:64px;width:150px;--v:-26px}
+#env{position:absolute;z-index:3;left:50%;top:52%;width:120px;height:auto;opacity:0;pointer-events:none}.part #env{animation:part 1.2s cubic-bezier(.5,0,.8,.6)}@keyframes part{0%{opacity:0;transform:translate(-50%,0) rotate(-20deg) scale(.4)}20%{opacity:1;transform:translate(-50%,-20px) rotate(-20deg) scale(1.2)}100%{opacity:1;transform:translate(60vw,-460px) rotate(-28deg) scale(.7)}}
+footer{background:#d9f0fc;padding:0 16px 34px;text-align:center;font-size:15px;color:#1f2a33}
+@media(max-width:760px){.end{padding-block:140px 110px}.cp{transform:none}.cp .bd{grid-template-columns:minmax(0,1fr);padding:20px 0 14px}.adr{order:-1;border:0;padding:0 20px;display:grid;grid-template-columns:minmax(0,1fr) auto}.adr ul{padding:12px 0 0;margin:0}.tim{width:92px;height:112px;grid-column:2;grid-row:1}.adr ul{grid-row:2;grid-column:1/-1}.cac{right:98px;top:14px;width:86px;height:86px}#msg{padding:20px 20px 0}.e4,.e5{display:none}.e1,.e2,.e3{width:74%;bottom:-24px}}
+</style>
+<section class="end" id="contact"><img class="nu e4" src="nuage1.webp" alt=""><img class="nu e5" src="nuage2.webp" alt=""><div class="w"><div class="in" data-n><i class="dot"></i>
+<h2 data-en="Shall we work together?">On travaille ensemble&nbsp;?</h2>
+<div class="cp"><div class="bd"><div id="msg"><p class="hi" data-en="Hello,">Bonjour,</p>
+<p data-en="Thank you for travelling with me. Are you looking for a full stack developer? Write to me, I will be happy to talk.">Merci d’avoir voyagé avec moi. Vous cherchez une développeuse Full Stack ? Écrivez-moi, je serai ravie d’échanger avec vous.</p>
+<p class="sig">Yossra</p><div class="cta"><a class="btn" id="mail" href="mailto:zghalyossra04@gmail.com" data-en="Write to me">M’écrire</a><a class="btn o" href="https://www.linkedin.com/in/zghal-yossra-888784196">LinkedIn</a><a class="btn o" href="CV_Yossra_Zghal_FullStack.pdf" download data-en="My CV">Mon CV</a></div></div>
+<div class="adr"><div class="tim"><img src="portrait.webp" alt=""></div><div class="cac" aria-hidden="true"><span>NICE<br>FRANCE</span></div><ul><li><span>Yossra ZGHAL</span></li><li><span data-en="Full Stack Developer">Développeuse Full Stack</span></li><li><span>zghalyossra04@gmail.com</span></li><li><span>Nice, France</span></li></ul></div></div></div></div></div>
+<img class="nu e1" src="nuage2.webp" alt=""><img class="nu e3" src="nuage2.webp" alt=""><img class="nu e2" src="nuage1.webp" alt=""><img id="env" src="avion.webp" alt=""></section>
+<svg id="line" aria-hidden="true"><path id="base"/><path id="red"/><circle id="ball" r="11"/></svg>
+</main>
+<footer data-en="Yossra Zghal, Nice, France">Yossra Zghal, Nice, France</footer>
+
+<script src="voyage.js"></script>
+<script>
+{
+/* ---------- Contenu : [français, anglais] ---------- */
+const trip=[["Sfax", ["Sfax, Tunisie, 2017 – 2020", "Sfax, Tunisia, 2017 – 2020"],
+["Je poursuis mon rêve", "I follow my dream"], [["<b>DEV Media</b>, stage de 2 mois : une plateforme web de recherche de services.", "<b>DEV Media</b>, 2-month internship: a web platform for finding services."],
+["<b>Zeta Box</b>, stage de 7 mois : une application mobile pour aider les personnes atteintes d’Alzheimer.", "<b>Zeta Box</b>, 7-month internship: a mobile app to help people with Alzheimer’s."]],
+["PHP", "React Native", "Node.js", "MongoDB"],
+["Après mon bac, je choisis l’informatique. J’aime ce que je fais, et je suis <b>major de promotion trois ans de suite</b>.", "After high school, I choose computer science. I love what I do, and I finish <b>top of my class three years in a row</b>."]],
+["Budapest", ["Budapest, Hongrie, 2020 – 2023", "Budapest, Hungary, 2020 – 2023"],
+["Une bourse, et je m’envole", "A scholarship, and I take off"], [["<b>Tech Mahindra</b>, 5 mois, pendant mes études : je prépare des données pour l’IA.", "<b>Tech Mahindra</b>, 5 months, during my studies: I prepare data for AI."],
+["<b>DEKRA</b>, 1 an et 2 mois : migration vers Azure. Je forme les équipes en France, en Allemagne et au Danemark.", "<b>DEKRA</b>, 1 year 2 months: move to Azure. I train teams in France, Germany and Denmark."]],
+["Microsoft Azure", "ServiceNow"],
+["J’obtiens la <b>bourse du gouvernement hongrois</b>, Stipendium Hungaricum. J’étudie à ELTE, l’une des meilleures universités du pays, et je termine mon master <b>avec excellence</b>.", "I win the <b>Hungarian government scholarship</b>, Stipendium Hungaricum. I study at ELTE, one of the country’s best universities, and finish my master’s <b>with excellence</b>."]],
+["Grenoble", ["Grenoble, 2023 – 2024", "Grenoble, France, 2023 – 2024"],
+["La France, mon rêve", "France, my dream"], [["<b>Tenevia</b>, 1 an : des logiciels qui surveillent les rivières avec des caméras.", "<b>Tenevia</b>, 1 year: software that watches rivers with cameras."],
+["Je fais passer une application de Java 9 à Java 19.", "I move an application from Java 9 to Java 19."]],
+["Java", "Spring Boot", "Angular", "PostgreSQL"],
+["Je veux aussi un diplôme français. Je suis acceptée en <b>Master Génie Logiciel</b> à l’Université Grenoble Alpes, <b>en alternance</b> : j’étudie et je travaille en même temps.", "I also want a French degree. I am accepted for a <b>Master’s in Software Engineering</b> at Université Grenoble Alpes, <b>on a work-study contract</b>: I study and work at the same time."]],
+["Nice", ["Nice, 2024 – 2025", "Nice, France, 2024 – 2025"],
+["Direction la Côte d’Azur", "Next stop, the French Riviera"], [["<b>Amadeus</b>, 1 an : je trouve des erreurs dans près de 20 % des fichiers de test analysés, et je crée l’application qui les évite.", "<b>Amadeus</b>, 1 year: I find errors in nearly 20% of the test files I check, and build the application that prevents them."]],
+["Figma", "Python", "Docker", "Jenkins"],
+["Je prépare un <b>MBA Expert UX/UI Design</b> en parallèle de mon travail. Maintenant, je sais dessiner une application, puis la développer.", "I study for an <b>MBA in UX/UI Design</b> alongside my job. Now I can design an application, then build it."]],
+["Monaco", ["Monaco, depuis octobre 2025", "Monaco, since October 2025"],
+["Je crée mes propres applications", "I create my own applications"], [["Je conçois et je déploie seule une application : une réclamation prend 5 minutes au lieu de 20 à 25.", "I design and deploy an application on my own: a claim takes 5 minutes instead of 20 to 25."],
+["Je participe à un assistant IA pour le réseau.", "I contribute to an AI assistant for the network."]],
+["Kubernetes", "MCP", "FFmpeg"],
+["J’arrive chez <b>Monaco Telecom</b> comme consultante. Onze mois plus tard, <b>l’entreprise me recrute</b>.", "I join <b>Monaco Telecom</b> as a consultant. Eleven months later, <b>the company hires me</b>."]]];
+const skills=[["Backend","Java, Spring Boot, JPA / Hibernate, Maven, API REST, Node.js, Express, Python"],["Frontend","Angular, TypeScript, JavaScript, HTML5, CSS3"],["UX/UI",["Figma, Adobe XD, maquettes, prototypes, conception d’interfaces","Figma, Adobe XD, mockups, prototypes, interface design"]],["DevOps & Cloud","Docker, Kubernetes, ArgoCD, Jenkins, GitLab, Linux, Microsoft Azure"],[["Bases de données","Databases"],"PostgreSQL, MariaDB, MongoDB"],["Tests",["JUnit, tests end-to-end, Selenium, Postman, Swagger","JUnit, end-to-end tests, Selenium, Postman, Swagger"]],[["Intelligence artificielle","Artificial intelligence"],["MCP, assistants IA","MCP, AI assistants"]],[["Méthodes","Ways of working"],"Agile Scrum, SAFe, Kanban, Jira, Confluence, Git"]];
+const edu=[["MBA Expert UX/UI Design",["MyDigitalSchool, Nice, en alternance chez Amadeus","MyDigitalSchool, Nice, work-study at Amadeus"],"2024 – 2025",""],[["Master Génie Logiciel","Master’s in Software Engineering"],["Université Grenoble Alpes, en alternance chez Tenevia","Université Grenoble Alpes, work-study at Tenevia"],"2023 – 2024",""],["MSc Computer Science",["Université ELTE, Budapest","ELTE University, Budapest"],"2020 – 2022",["Bourse du gouvernement hongrois","Hungarian government scholarship"]],[["Licence Systèmes Informatiques","Bachelor’s in Information Systems"],["ISET Sfax, Tunisie","ISET Sfax, Tunisia"],"2017 – 2020",["Major de promotion 3 ans","Top of my class 3 years"]]];
+
+const $=i=>document.getElementById(i),en=[...document.querySelectorAll('[data-en]')];
+en.forEach(e=>e.dataset.fr=e.innerHTML);
+let L=0;const x=v=>Array.isArray(v)?v[L]:v;
+const main=$('main'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+$('tv').innerHTML=[...Array(24)].map((_,i)=>{const c=[['#ffd9a0','#7fb8a4'],['#a8d4ee','#e0a36b'],['#f7b7a3','#5b7fa6'],['#cfe3b0','#c9705a']][(i*7)%4];return`<button type="button" style="--c1:${c[0]};--c2:${c[1]}"></button>`}).join('');
+
+/* ---------- Le voyage ---------- */
+let stops=()=>{};
+{const vol=$('parcours'),sc=$('sc'),names=trip.map(t=>t[0]);let at=0,V=null;
+$('vis').innerHTML=names.map(n=>`<span class="vi">${n}</span>`).join('');
+const show=()=>{document.querySelectorAll('[data-e]').forEach((e,i)=>e.classList.toggle('now',i==at));[...$('go').children].forEach((b,i)=>i==at?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'))};
+const len=()=>vol.offsetHeight-sc.offsetHeight,jump=i=>scrollTo({top:vol.getBoundingClientRect().top+scrollY-parseFloat(getComputedStyle(sc).top)+len()*i/5,behavior:calm.matches?'instant':'smooth'});
+stops=()=>{$('ets').innerHTML=trip.map((t,i)=>`<article class="et" data-e><p class="w1">${x(t[1])}</p><h2>${x(t[2])}</h2><p class="his">${x(t[5])}</p><ul>${t[3].map(l=>`<li>${x(l)}</li>`).join('')}</ul><div class="bag"><b>${x(['Dans ma valise','In my suitcase'])}</b>${t[4].map(c=>`<span>${c}</span>`).join('')}</div></article>`).join('');
+  $('go').innerHTML=[x(['Départ','Start']),...names].map(n=>`<button type="button">${n}</button>`).join('');[...$('go').children].forEach((b,i)=>b.onclick=()=>jump(i));show()};
+$('dec').onclick=()=>jump(1);
+const air=()=>{const w=sc.clientWidth,h=sc.clientHeight,m=w<820,d=m?`M${-90} ${h*.62}C${w*.2} ${h*.4} ${w*.55} ${h*.72} ${w*.72} ${h*.5}S${w} ${h*.38} ${w+110} ${h*.42}`:`M${-150} ${h*.86}C${w*.16} ${h*.7} ${w*.42} ${h*.98} ${w*.52} ${h*.62}S${w*.5} ${h*.16} ${w*.68} ${h*.12}S${w*.95} ${h*.3} ${w+150} ${h*.1}`;
+  $('rt0').innerHTML=`<path d="${d}" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 27"/>`;$('av').style.offsetPath=`path("${d}")`};new ResizeObserver(air).observe(sc);if(calm.matches)$('av').style.offsetDistance='62%';
+const read=()=>{const t=Math.min(5,Math.max(0,(parseFloat(getComputedStyle(sc).top)-vol.getBoundingClientRect().top)/len()*5)),n=Math.round(t),k=Math.abs(t-n)<.31?n:-1;if(k!=at){at=k;show()}V?.to(t)};
+addEventListener('scroll',read,{passive:true});addEventListener('resize',read);
+const start=()=>{try{V=voyage($('carte'),[...$('vis').children],calm.matches);new IntersectionObserver(v=>V.view(v[0].isIntersecting)).observe(sc);if(!calm.matches)sc.onpointermove=e=>{if(e.pointerType=='mouse')V.mouse(e.clientX/innerWidth-.5)};read()}catch(e){V=null}};
+start()}
+
+/* ---------- Essai 1 : traiter une réclamation (1 seconde = 2,5 minutes) ---------- */
+const steps=[["Lecture du fichier d’appels","Reading the call file"],["Opérateur trouvé","Operator found"],["Données confidentielles retirées","Confidential data removed"],["Fichier Excel créé","Excel file created"],["Email envoyé avec la pièce jointe","Email sent with the attachment"]];
+let cr=0;const idle1=()=>{cr++;$('cs').textContent=x(["Cliquez pour comparer les deux méthodes.","Click to compare both methods."]);$('t1').textContent='20-25 min';$('t2').textContent='5 min';$('b1').style.width='100%';$('b2').style.width='22.2%'};
+$('cgo').onclick=()=>{const id=++cr,t0=performance.now();const f=t=>{if(id!=cr)return;const m=Math.min(22.5,(t-t0)/400),a=Math.min(5,m);$('t1').textContent=m<22.5?Math.floor(m)+' min':'20-25 min';$('t2').textContent=Math.floor(a)+' min';$('b1').style.width=Math.max(4,m/22.5*100)+'%';$('b2').style.width=Math.max(4,a/22.5*100)+'%';
+  const msg=a<5?x(steps[Math.min(4,a|0)]):m<22.5?x(["Email envoyé. À la main, ce n’est pas fini.","Email sent. By hand, it is still going."]):x(["75 à 80 % de temps gagné sur chaque réclamation.","75 to 80% of the time saved on every claim."]);if($('cs').textContent!=msg)$('cs').textContent=msg;if(m<22.5)requestAnimationFrame(f)};requestAnimationFrame(f)};
+
+/* ---------- Essai 2 : trouver l'écran noir ---------- */
+const tvs=[...$('tv').children];let bad=-1,tt=0,tm=0;
+const idle2=()=>{clearTimeout(tm);bad=-1;tvs.forEach((b,i)=>{b.className='';b.setAttribute('aria-label',x(['Chaîne ','Channel '])+(i+1))});$('ts').textContent=x(["Une chaîne va tomber en panne. Saurez-vous la voir ?","One channel is about to fail. Will you spot it?"])};
+$('tgo').onclick=()=>{idle2();$('ts').textContent=x(["Surveillez bien les 24 chaînes...","Keep your eyes on all 24 channels..."]);tm=setTimeout(()=>{bad=Math.random()*24|0;tvs[bad].className='x';tvs[bad].setAttribute('aria-label',x(['Écran noir','Black screen']));tt=performance.now()},1200+Math.random()*2600)};
+tvs.forEach((b,i)=>b.onclick=()=>{if(i!=bad)return;const n=((performance.now()-tt)/1000).toFixed(1);b.className='x ok';bad=-1;$('ts').textContent=x([`Trouvé en ${n.replace('.',',')} s. Avec des centaines de chaînes, jour et nuit, il faut un outil.`,`Found in ${n} s. With hundreds of channels, day and night, you need a tool.`])});
+
+/* ---------- Essai 3 : poser une question ---------- */
+const qa=[[["Pourquoi ai-je plusieurs alarmes ?","Why do I have several alarms?"],["Elles ont commencé dans la même minute. Elles ont peut-être une seule cause : regardez l’équipement qu’elles ont en commun.","They started within the same minute. They may share one cause: look at the device they have in common."]],[["Par quoi commencer ?","Where should I start?"],["Par l’alarme la plus ancienne. Les autres sont peut-être ses conséquences.","With the oldest alarm. The others may be its consequences."]],[["Peux-tu redémarrer l’équipement ?","Can you restart the device?"],["Non, je peux seulement lire les données. La décision reste à l’équipe.","No, I can only read the data. The decision stays with the team."]]];
+let qi=0,qt=0;const ask=(i,now)=>{qi=i;clearTimeout(qt);const q=`<p class="q">${x(qa[i][0])}</p>`,a=`<p class="a">${x(qa[i][1])}</p>`;$('chat').innerHTML=q+(now?a:'<span class="d"><i></i><i></i><i></i></span>');if(!now)qt=setTimeout(()=>$('chat').innerHTML=q+a,900);[...$('qs').children].forEach((b,k)=>b.setAttribute('aria-pressed',k==i))};
+
+/* ---------- Carte : technologie -> entreprises ---------- */
+const cos=['Monaco Telecom','Amadeus','Tenevia','DEKRA','Zeta Box','DEV Media'];
+const use={'Java':[0,2],'Spring Boot':[0,2],'Angular':[0,1,2],'Python':[0,1],'Docker':[0,1],'PostgreSQL':[0,2,5],'MongoDB':[1,4],'Figma':[0,1],'Azure':[1,3],'React':[4]};
+let sel='Angular';$('ms').innerHTML=Object.keys(use).map(k=>`<button type="button">${k}</button>`).join('');$('mc').innerHTML=cos.map(c=>`<span>${c}</span>`).join('');
+const bs=[...$('ms').children],cs=[...$('mc').children];bs.forEach(b=>b.onclick=b.onpointerenter=()=>{if(sel!=b.textContent){sel=b.textContent;wires()}});
+function wires(){const o=$('map').getBoundingClientRect();let a='',z='';bs.forEach(b=>{const h=b.textContent==sel,p=b.getBoundingClientRect(),x1=p.right-o.left,y1=p.top+p.height/2-o.top;b.className=h?'h':'';b.setAttribute('aria-pressed',h);use[b.textContent].forEach(i=>{const q=cs[i].getBoundingClientRect(),x2=q.left-o.left,y2=q.top+q.height/2-o.top,m=(x1+x2)/2,d=`<path ${h?'class="h" pathLength="1"':''} d="M${x1} ${y1}C${m} ${y1} ${m} ${y2} ${x2} ${y2}"/>`;h?z+=d:a+=d})});cs.forEach((c,i)=>c.className=use[sel].includes(i)?'h':'');$('wires').innerHTML=a+z}
+new ResizeObserver(wires).observe($('map'));
+
+/* ---------- Langue ---------- */
+function render(){
+  document.documentElement.lang=L?'en':'fr';$('lang').textContent=L?'FR':'EN';$('lang').setAttribute('aria-label',L?'Lire cette page en français':'Read this page in English');
+  en.forEach(e=>e.innerHTML=L?e.dataset.en:e.dataset.fr);
+  stops();
+  $('sk').innerHTML=skills.map(s=>`<div><b>${x(s[0])}</b>${x(s[1])}</div>`).join('');
+  $('ed').innerHTML=edu.map((e,i)=>`<div class="bil" style="--c:${i%2?'#5cb6e6':'#ffd35c'}"><div class="g"><h3>${x(e[0])}</h3><p>${x(e[1])}</p></div>${e[3]?`<div class="tam">${x(e[3])}</div>`:''}<div class="c"><b>${['NCE','GNB','BUD','SFA'][i]}</b><img src="avion.webp" alt="">${e[2].replace(' – ',' –<br>')}</div></div>`).reverse().join('');
+  $('qs').innerHTML=qa.map(q=>`<button type="button">${x(q[0])}</button>`).join('');[...$('qs').children].forEach((b,i)=>b.onclick=()=>ask(i));
+  idle1();idle2();ask(qi,1);layout();
+}
+
+/* ---------- La ligne : elle passe par chaque point ---------- */
+const base=$('base'),red=$('red'),ball=$('ball');
+let len=0,ns=[],ys=[];
+function layout(){
+  const o=main.getBoundingClientRect(),c=e=>{const r=e.getBoundingClientRect();return[r.left+r.width/2-o.left,r.top+r.height/2-o.top,r.height/2]};
+  const s=c($('start'));ns=[...document.querySelectorAll('[data-n]')];
+  let d=`M${s[0]} ${s[1]+s[2]}`,p=[s[0],s[1]+s[2]];ys=[];
+  ns.forEach(n=>{const q=c(n.querySelector('.dot')),far=Math.abs(q[0]-p[0])>4,g=Math.min(112,(q[1]-p[1])*.8);
+    d+=far?` L${p[0]} ${q[1]-g} C${p[0]} ${q[1]-g*.38} ${q[0]} ${q[1]-g*.62} ${q[0]} ${q[1]}`:` L${q[0]} ${q[1]}`;p=q;ys.push(q[1])});
+  base.setAttribute('d',d);red.setAttribute('d',d);len=red.getTotalLength();red.style.strokeDasharray=len;move();
+}
+function move(){
+  const bottom=innerHeight+scrollY>=document.documentElement.scrollHeight-4;
+  const y=calm.matches||bottom?1e9:innerHeight*.6-main.getBoundingClientRect().top;
+  let a=0,b=len;for(let i=0;i<18;i++){const m=(a+b)/2;red.getPointAtLength(m).y<y?a=m:b=m}
+  const p=red.getPointAtLength(a);red.style.strokeDashoffset=len-a;ball.setAttribute('cx',p.x);ball.setAttribute('cy',p.y);
+  ns.forEach((n,i)=>n.classList.toggle('on',ys[i]<=p.y+3));menu(bottom);
+}
+/* ---------- Menu : la ligne se remplit selon la section lue ---------- */
+const links=[...document.querySelectorAll('.top nav a')],secs=links.map(a=>document.querySelector(a.hash));
+function menu(bottom){
+  const y=innerHeight*.5,T=secs.map(e=>e.getBoundingClientRect().top);let i=bottom?4:-1;if(!bottom)T.forEach((t,k)=>{if(t<=y)i=k});
+  const f=i<0?0:i>3?4:i+(y-T[i])/(T[i+1]-T[i]);$('fill').style.transform=`scaleX(${f/4})`;
+  links.forEach((a,k)=>{a.classList.toggle('done',k<=i);k==i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});
+}
+/* ---------- Contact : l'avion part, puis la messagerie s'ouvre ---------- */
+$('mail').onclick=e=>{if(calm.matches)return;e.preventDefault();const c=$('contact');c.classList.remove('part');void c.offsetWidth;c.classList.add('part');setTimeout(()=>{c.classList.remove('part');location.href=$('mail').href},1050)};
+let busy=0;addEventListener('scroll',()=>{if(!busy){busy=1;requestAnimationFrame(()=>{busy=0;move()})}},{passive:true});
+const ro=new ResizeObserver(()=>layout());ro.observe(main);document.fonts?.ready.then(layout);
+$('lang').onclick=()=>{const all=()=>[...document.querySelectorAll('main section')],k=all().findIndex(e=>e.getBoundingClientRect().bottom>120),t=all()[k].getBoundingClientRect().top;L=1-L;try{localStorage.setItem('lang',L)}catch(e){}render();scrollBy({top:all()[k].getBoundingClientRect().top-t,behavior:'instant'})};
+try{L=+localStorage.getItem('lang')||0}catch(e){}
+render();
+}
+</script>
+</body>
+</html>

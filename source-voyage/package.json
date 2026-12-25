@@ -1,0 +1,13 @@
+{
+  "name": "voyage",
+  "private": true,
+  "scripts": {
+    "build": "esbuild vol.js --bundle --minify --format=iife --target=es2020 --outfile=../voyage.js"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
